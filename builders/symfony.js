@@ -32,8 +32,7 @@ const getCache = cache => {
 const getServices = options => ({
   appserver: {
     build_as_root_internal: [
-      'curl -sS https://get.symfony.com/cli/installer | bash',
-      'mv /root/.symfony5/bin/symfony /usr/local/bin/symfony',
+      'curl -fsSL https://get.symfony.com/cli/installer | bash -s -- --install-dir=/usr/local/bin',
       ...(options.build_root || []),
     ],
     build_internal: options.build,
