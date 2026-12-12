@@ -1,8 +1,10 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
 * Fixed Symfony CLI installation by using the installer's explicit install directory.
-* Updated to [@lando/redis@1.3.0](https://github.com/lando/redis/releases/tag/v1.3.0)
+* Updated to [@lando/redis@1.3.0](https://github.com/lando/redis/releases/tag/v1.3.0) to support Redis 7.2, 7.4 and 8.x and change the default for `cache: redis` from 5 to 7.4
 * Updated to [@lando/php@1.12.0](https://github.com/lando/php/releases/tag/v1.12.0) to enable mod_headers/mod_expires by default and fix xdebug log ownership
+* Fixed Composer installation and MariaDB 11.4/11.8 `mysqldump` warnings with the bundled PHP plugin
+* Updated the bundled [@lando/nginx@1.6.0](https://github.com/lando/nginx/releases/tag/v1.6.0) so Nginx workers can serve PHP-generated files
 * Fixed MySQL 8.2+ startup failure by replacing removed `expire_logs_days` with `binlog_expire_logs_seconds` [#88](https://github.com/lando/symfony/issues/88)
 * Fixed `mysql:8` startup failure by using the MySQL 8 config instead of the 5.7 config
 
