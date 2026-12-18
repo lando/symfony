@@ -11,7 +11,7 @@ Lando offers a configurable [recipe](https://docs.lando.dev/landofile/recipes.ht
 
 #### Features of this plugin:
 
-* Configurable `php` version (e.g., PHP 5.3 to 8.4+ via Lando's PHP service)
+* Configurable `php` version (e.g., PHP 5.3 to 8.6+ via Lando's PHP service)
 * Configurable `webroot`
 * Configurable web server (`apache` or `nginx`)
 * Configurable database backend (`mariadb`, `mysql`, or `postgres`)
