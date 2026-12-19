@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.12.4 - [December 19, 2026](https://github.com/lando/symfony/releases/tag/v1.12.4)
+
 * Updated to [@lando/redis@1.4.0](https://github.com/lando/redis/releases/tag/v1.4.0) for Redis 8.4/8.6 support
 
 ## v1.12.3 - [December 12, 2026](https://github.com/lando/symfony/releases/tag/v1.12.3)
