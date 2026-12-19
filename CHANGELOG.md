@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated to [@lando/redis@1.4.0](https://github.com/lando/redis/releases/tag/v1.4.0) for Redis 8.4/8.6 support
+
 ## v1.12.3 - [December 12, 2026](https://github.com/lando/symfony/releases/tag/v1.12.3)
 
 * Fixed Symfony CLI installation by using the installer's explicit install directory.
